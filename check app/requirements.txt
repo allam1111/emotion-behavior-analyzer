@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+fer
+tensorflow
+tf-keras
+deepface
+pyttsx3
+Pillow
+matplotlib
+numpy
